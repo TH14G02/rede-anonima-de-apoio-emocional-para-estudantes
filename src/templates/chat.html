@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#e8f5ee">
+  <title>Chat Sekhmet | Acolhimento</title>
+  <link rel="icon" type="image/svg+xml" href="/static/images/sekhmet-mark.svg">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body class="page-chat">
+  <header class="site-header">
+    <a class="brand" href="/" aria-label="Sekhmet — início">
+      <img class="brand-mark" src="/static/images/sekhmet-mark.svg" alt="">
+      <span>Sekhmet</span>
+    </a>
+    <nav class="main-nav" aria-label="Navegação principal">
+      <a href="/">Início</a>
+      <a href="/comunidade">Comunidade</a>
+      <a href="/sobre">Sobre</a>
+    </nav>
+  </header>
+
+  <main class="chat-main">
+    <section class="chat-card" aria-labelledby="chat-title">
+      <div class="chat-heading-icon" aria-hidden="true">
+        <svg viewBox="0 0 54 48"><path d="M5 7h29a8 8 0 0 1 8 8v11a8 8 0 0 1-8 8H20l-9 7v-7a8 8 0 0 1-6-8V15a8 8 0 0 1 8-8Z"/><circle cx="17" cy="20" r="2"/><circle cx="25" cy="20" r="2"/><circle cx="33" cy="20" r="2"/><path d="M38 13h4a7 7 0 0 1 7 7v9a7 7 0 0 1-5 7v5l-7-5"/></svg>
+      </div>
+      <h1 id="chat-title">Chat Sekhmet</h1>
+      <p class="chat-subtitle">Conecte-se com seu par e compartilhe pensamentos, dúvidas e apoio.</p>
+
+      <div class="role-confirmation" id="role-confirmation">
+        <span class="confirmation-icon" id="role-symbol" aria-hidden="true">♧</span>
+        <span><small>Você está conectado como:</small><strong id="current-role">Carregando...</strong></span>
+      </div>
+
+      <div class="pair-bar" id="pair-bar" data-state="waiting">
+        <span class="pair-indicator" id="pair-indicator" aria-hidden="true">…</span>
+        <div class="pair-copy">
+          <strong id="pair-title">Procurando um par...</strong>
+          <span id="pair-description">Assim que alguém estiver disponível, a conversa começa.</span>
+        </div>
+        <button class="text-button" id="rematch-button" type="button" hidden>↻ Trocar par</button>
+      </div>
+
+      <div class="risk-banner" id="risk-banner" role="status" aria-live="polite" hidden>
+        <strong id="risk-title">Você merece apoio agora.</strong>
+        <p id="risk-message">Se estiver passando por uma situação difícil, procure alguém de confiança e apoio profissional.</p>
+        <div class="risk-links"><a href="tel:188">CVV 188 — gratuito, 24 horas</a><a href="https://cvv.org.br" target="_blank" rel="noopener noreferrer">Atendimento por chat</a></div>
+        <button type="button" class="risk-dismiss" id="risk-dismiss" aria-label="Fechar aviso">×</button>
+      </div>
+
+      <div class="messages-panel" id="messages-panel" aria-live="polite" aria-label="Mensagens da conversa">
+        <div class="empty-chat" id="empty-chat">
+          <span class="empty-chat-icon" aria-hidden="true">▢</span>
+          <strong id="empty-title">Aguardando conexão...</strong>
+          <span id="empty-description">Você verá as mensagens aqui quando seu par estiver disponível.</span>
+        </div>
+      </div>
+
+      <p class="chat-feedback" id="chat-feedback" role="status" aria-live="polite"></p>
+      <form class="message-form" id="message-form">
+        <label class="sr-only" for="message-input">Digite sua mensagem</label>
+        <input id="message-input" name="message" type="text" maxlength="700" placeholder="Digite sua mensagem..." autocomplete="off" disabled>
+        <button class="send-button" id="send-button" type="submit" aria-label="Enviar mensagem" disabled>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 11 18-8-7.5 18-2.8-7.7L3 11Z"/><path d="m10.7 13.3 4.8-4.8"/></svg>
+        </button>
+      </form>
+
+      <div class="chat-actions">
+        <span class="privacy-caption"><span aria-hidden="true">⌑</span> Conversa temporária e anônima</span>
+        <button class="end-button" id="end-button" type="button" hidden>Encerrar conversa</button>
+      </div>
+
+      <section class="rating-panel" id="rating-panel" hidden>
+        <strong>Como foi essa conversa?</strong>
+        <p>Sua avaliação é anônima e não fica vinculada ao seu identificador.</p>
+        <div class="rating-options" role="group" aria-label="Avaliação de 1 a 5">
+          <button type="button" data-rating="1" aria-label="1 estrela">★</button>
+          <button type="button" data-rating="2" aria-label="2 estrelas">★</button>
+          <button type="button" data-rating="3" aria-label="3 estrelas">★</button>
+          <button type="button" data-rating="4" aria-label="4 estrelas">★</button>
+          <button type="button" data-rating="5" aria-label="5 estrelas">★</button>
+        </div>
+        <button class="button button-primary rating-submit" id="rating-submit" type="button" disabled>Enviar avaliação</button>
+        <button class="skip-rating" id="skip-rating" type="button">Pular avaliação</button>
+      </section>
+
+      <div class="finished-panel" id="finished-panel" hidden>
+        <strong>Obrigado por participar.</strong>
+        <p>A conversa foi encerrada e o histórico temporário foi apagado.</p>
+        <a class="button button-primary" href="/">Voltar ao início</a>
+      </div>
+
+      <p class="chat-disclaimer">O Sekhmet oferece acolhimento entre pares e não substitui atendimento psicológico ou profissional.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span class="footer-line"></span>
+    <p>Sekhmet — A força que protege, o acolhimento que cura.</p>
+    <span class="footer-line"></span>
+  </footer>
+  <script src="/static/chat.js" defer></script>
+</body>
+</html>

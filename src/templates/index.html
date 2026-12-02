@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#e8f5ee">
+  <meta name="description" content="Sekhmet — um espaço anônimo de acolhimento e conversa entre estudantes.">
+  <title>Sekhmet | Um espaço para estudantes</title>
+  <link rel="icon" type="image/svg+xml" href="/static/images/sekhmet-mark.svg">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body class="page-home">
+  <header class="site-header">
+    <a class="brand" href="/" aria-label="Sekhmet — início">
+      <img class="brand-mark" src="/static/images/sekhmet-mark.svg" alt="">
+      <span>Sekhmet</span>
+    </a>
+    <nav class="main-nav" aria-label="Navegação principal">
+      <a class="active" href="/">Início</a>
+      <a href="/comunidade">Comunidade</a>
+      <a href="/sobre">Sobre</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero-section">
+      <span class="eyebrow">UM ESPAÇO PARA ESTUDANTES</span>
+      <h1>Que bom ter você aqui.</h1>
+      <p class="hero-copy">Um espaço anônimo para compartilhar sentimentos,<br class="desktop-break"> conversar e encontrar acolhimento. No seu tempo, do seu jeito.</p>
+      <a class="button button-primary hero-button" href="#papeis">Começar agora <span aria-hidden="true">→</span></a>
+
+      <div class="gentle-reminder">
+        <span class="heart-icon" aria-hidden="true">♥</span>
+        <span class="reminder-divider"></span>
+        <div>
+          <strong>Você merece ser ouvido.</strong>
+          <p>Não precisa ter todas as respostas. Às vezes, conversar já é um começo.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="roles-section" id="papeis">
+      <h2>Um espaço de acolhimento</h2>
+      <p class="section-lead">Escolha como deseja participar hoje.</p>
+      <div class="role-cards">
+        <button class="role-card role-student" type="button" data-role="estudante">
+          <span class="role-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48"><path d="M4 17 24 7l20 10-20 10L4 17Z"/><path d="M12 22v11c7 6 17 6 24 0V22M44 18v13"/><path d="M19 28v8"/></svg>
+          </span>
+          <span class="role-divider"></span>
+          <span class="role-description"><strong>Estudante</strong><small>Compartilhe o que sente.</small></span>
+          <span class="role-arrow" aria-hidden="true">→</span>
+        </button>
+        <button class="role-card role-listener" type="button" data-role="ouvinte">
+          <span class="role-icon people-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48"><circle cx="24" cy="14" r="7"/><path d="M10 39c0-8 5-13 14-13s14 5 14 13M10 12a6 6 0 0 0 0 12M4 36c0-5 2-8 7-10M38 12a6 6 0 0 1 0 12M44 36c0-5-2-8-7-10"/></svg>
+          </span>
+          <span class="role-divider"></span>
+          <span class="role-description"><strong>Ouvinte</strong><small>Ofereça acolhimento.</small></span>
+          <span class="role-arrow" aria-hidden="true">→</span>
+        </button>
+      </div>
+      <p class="anonymous-note"><span aria-hidden="true">✦</span> Você recebe um identificador temporário. Não pedimos nome, e-mail ou matrícula.</p>
+      <p class="loading-note" id="home-status" role="status" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span class="footer-line"></span>
+    <p>Sekhmet — A força que protege, o acolhimento que cura.</p>
+    <span class="footer-line"></span>
+  </footer>
+  <script src="/static/home.js" defer></script>
+</body>
+</html>

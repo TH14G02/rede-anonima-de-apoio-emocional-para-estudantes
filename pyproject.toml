@@ -1,19 +1,18 @@
 [project]
-name = "rede-de-apoio"
-version = "0.1.0"
-description = "Add your description here"
+name = "sekhmet"
+version = "1.0.0"
+description = "Rede anônima de apoio emocional para estudantes"
 readme = "README.md"
 authors = [
-    { name = "Thiago", email = "te770760@gmail.com" }
+    { name = "Equipe Sekhmet" }
 ]
-requires-python = ">=3.15"
+requires-python = ">=3.11"
 dependencies = [
-    "fastapi>=0.165.0",
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.30.0",
+    "pydantic>=2.7.0",
+    "python-dotenv>=1.0.0",
 ]
 
-[project.scripts]
-rede-de-apoio = "rede_de_apoio:main"
-
-[build-system]
-requires = ["uv_build>=0.13.10,<0.14.0"]
-build-backend = "uv_build"
+[tool.uv]
+package = false

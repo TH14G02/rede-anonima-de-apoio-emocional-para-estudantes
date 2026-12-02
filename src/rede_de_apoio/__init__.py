@@ -1,2 +1,2 @@
 def main() -> None:
-    print("Hello from rede-de-apoio!")
+    print("Execute o servidor com: uv run uvicorn src.main:app --reload")
